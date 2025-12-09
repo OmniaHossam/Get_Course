@@ -1,0 +1,35 @@
+* {
+    margin:0;
+    padding: 0;
+
+}
+.nav {
+    background-image:url(images/pexels-natalie-goodwin-2148267387-35072480.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+    
+}
+.nav ul {
+    text-align: center;
+    width:100%;
+    background-color: antiquewhite;
+    position: fixed;
+    
+}
+.nav ul a {
+    text-decoration: none;
+    text-align: center;
+    color: teal;
+    padding: 20px;
+
+}
+.nav li {
+    display: inline-block;
+    margin: 20px auto;
+    list-style: none;
+    
+    
+    
+}
